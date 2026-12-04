@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phone-Ready Check</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="top">
+    <img src="icons/icon-48.png" width="32" height="32" alt="">
+    <div class="top-text">
+      <h1>Phone-Ready Check</h1>
+      <p class="page" id="page">Checking this page...</p>
+    </div>
+  </header>
+
+  <main>
+    <div id="status" class="status" role="status" aria-live="polite">Running checks on this page...</div>
+
+    <section id="summary" class="summary" hidden aria-label="Summary">
+      <span class="pill pill-pass"><span class="ico" aria-hidden="true">&#10003;</span> <b id="n-pass">0</b> pass</span>
+      <span class="pill pill-warn"><span class="ico" aria-hidden="true">!</span> <b id="n-warn">0</b> warning</span>
+      <span class="pill pill-fail"><span class="ico" aria-hidden="true">&#10005;</span> <b id="n-fail">0</b> fail</span>
+    </section>
+
+    <ol id="results" class="results" hidden></ol>
+
+    <div id="actions" class="actions" hidden>
+      <a id="cta" class="btn btn-primary" target="_blank" rel="noopener">Run Google's full phone test</a>
+      <div class="row">
+        <button type="button" id="copy" class="btn btn-ghost">Copy report</button>
+        <button type="button" id="rerun" class="btn btn-ghost">Run again</button>
+      </div>
+      <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <p class="note">Load time and page weight are measured in your browser, so they are approximate.</p>
+    <p><a id="bench-link" target="_blank" rel="noopener">Benchmarks from the Small Business Website Report 2026</a></p>
+    <p class="by">Free tool by <a id="home-link" target="_blank" rel="noopener">Aman Web Designs</a>. Nothing leaves your browser.</p>
+  </footer>
+
+  <script src="checker.js"></script>
+  <script src="report.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Phone-Ready Check: small business website checker",
+  "short_name": "Phone-Ready Check",
+  "version": "1.0.0",
+  "description": "Check any small business website for phone visitors: tap-to-call, viewport, page weight, load time, schema and HTTPS.",
+  "homepage_url": "https://amanwebdesigns.com/",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "Phone-Ready Check",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "minimum_chrome_version": "102"
+}
